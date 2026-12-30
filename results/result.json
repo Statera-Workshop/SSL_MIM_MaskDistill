@@ -1,0 +1,17 @@
+{
+ "name": "sslb_maskdistill",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8922,
+ "chance": 0.5308,
+ "first10_loss": 0.28393,
+ "last10_loss": 0.14605,
+ "gpu_h": 0.041,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:22",
+ "notes": "MaskDistill (Peng et al. 2022): mask-token encoder (block mask 40 %), a linear head regresses the layer-normalised teacher features of masked patches, smooth L1; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
